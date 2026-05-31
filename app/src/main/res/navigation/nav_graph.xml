@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- Dashboard -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.clinicasangabriel.ui.dashboard.DashboardFragment"
+        android:label="Panel Principal"
+        tools:layout="@layout/fragment_dashboard">
+        <action android:id="@+id/action_dashboard_to_patientList"
+            app:destination="@id/patientListFragment" />
+        <action android:id="@+id/action_dashboard_to_appointmentList"
+            app:destination="@id/appointmentListFragment" />
+        <action android:id="@+id/action_dashboard_to_agenda"
+            app:destination="@id/agendaFragment" />
+        <action android:id="@+id/action_dashboard_to_report"
+            app:destination="@id/dailyReportFragment" />
+        <action android:id="@+id/action_dashboard_to_appointmentForm"
+            app:destination="@id/appointmentFormFragment">
+            <argument android:name="appointmentId" android:defaultValue="-1"
+                app:argType="long" />
+        </action>
+    </fragment>
+
+    <!-- Patient list -->
+    <fragment
+        android:id="@+id/patientListFragment"
+        android:name="com.clinicasangabriel.ui.patients.PatientListFragment"
+        android:label="Pacientes"
+        tools:layout="@layout/fragment_patient_list">
+        <action android:id="@+id/action_patientList_to_patientForm"
+            app:destination="@id/patientFormFragment">
+            <argument android:name="patientId" app:argType="long" android:defaultValue="-1" />
+        </action>
+    </fragment>
+
+    <!-- Patient form -->
+    <fragment
+        android:id="@+id/patientFormFragment"
+        android:name="com.clinicasangabriel.ui.patients.PatientFormFragment"
+        android:label="Registrar Paciente"
+        tools:layout="@layout/fragment_patient_form">
+        <argument android:name="patientId" app:argType="long" android:defaultValue="-1" />
+    </fragment>
+
+    <!-- Appointment list -->
+    <fragment
+        android:id="@+id/appointmentListFragment"
+        android:name="com.clinicasangabriel.ui.appointments.AppointmentListFragment"
+        android:label="Citas Médicas"
+        tools:layout="@layout/fragment_appointment_list">
+        <action android:id="@+id/action_appointmentList_to_appointmentForm"
+            app:destination="@id/appointmentFormFragment" />
+        <action android:id="@+id/action_appointmentList_to_consultationDetail"
+            app:destination="@id/consultationDetailFragment" />
+    </fragment>
+
+    <!-- Appointment form -->
+    <fragment
+        android:id="@+id/appointmentFormFragment"
+        android:name="com.clinicasangabriel.ui.appointments.AppointmentFormFragment"
+        android:label="Programar Cita"
+        tools:layout="@layout/fragment_appointment_form">
+        <argument android:name="appointmentId" app:argType="long" android:defaultValue="-1" />
+    </fragment>
+
+    <!-- Agenda -->
+    <fragment
+        android:id="@+id/agendaFragment"
+        android:name="com.clinicasangabriel.ui.agenda.AgendaFragment"
+        android:label="Agenda Diaria"
+        tools:layout="@layout/fragment_agenda">
+        <action android:id="@+id/action_agenda_to_consultationDetail"
+            app:destination="@id/consultationDetailFragment" />
+    </fragment>
+
+    <!-- Consultation detail -->
+    <fragment
+        android:id="@+id/consultationDetailFragment"
+        android:name="com.clinicasangabriel.ui.consultation.ConsultationDetailFragment"
+        android:label="Detalle de Consulta"
+        tools:layout="@layout/fragment_consultation_detail">
+        <argument android:name="appointmentId" app:argType="long" />
+    </fragment>
+
+    <!-- Daily report -->
+    <fragment
+        android:id="@+id/dailyReportFragment"
+        android:name="com.clinicasangabriel.ui.report.DailyReportFragment"
+        android:label="Reporte Diario"
+        tools:layout="@layout/fragment_daily_report" />
+
+    <!-- Notifications -->
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.clinicasangabriel.ui.notifications.NotificationsFragment"
+        android:label="Notificaciones"
+        tools:layout="@layout/fragment_notifications">
+        <action android:id="@+id/action_notifications_to_consultationDetail"
+            app:destination="@id/consultationDetailFragment" />
+    </fragment>
+
+</navigation>
