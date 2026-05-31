@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_agenda.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_agenda.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_appointment_form.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_appointment_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_patient_form.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_patient_form.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel-mergeDebugResources-52:/layout/fragment_agenda.xml",
+        "source": "com.clinicasangabriel-main-55:/layout/fragment_agenda.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel-mergeDebugResources-52:/layout/fragment_daily_report.xml",
+        "source": "com.clinicasangabriel-main-55:/layout/fragment_daily_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_patient_list.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_patient_list.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel-mergeDebugResources-52:/layout/fragment_patient_form.xml",
+        "source": "com.clinicasangabriel-main-55:/layout/fragment_patient_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_appointment_list.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_appointment_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\item_appointment.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\item_appointment.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\item_patient.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\item_patient.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel-mergeDebugResources-52:/layout/fragment_appointment_form.xml",
+        "source": "com.clinicasangabriel-main-55:/layout/fragment_appointment_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_consultation_detail.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_consultation_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel-mergeDebugResources-52:/layout/fragment_consultation_detail.xml",
+        "source": "com.clinicasangabriel-main-55:/layout/fragment_consultation_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_daily_report.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_daily_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-mergeDebugResources-52:\\layout\\fragment_notifications.xml",
+        "source": "C:\\Users\\emaac\\.gradle\\daemon\\8.13\\com.clinicasangabriel-main-55:\\layout\\fragment_notifications.xml"
+    }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clínica San Gabriel</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_patients">Pacientes</string>
+    <string name="nav_appointments">Citas</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_notifications">Avisos</string>
+    <string name="back_to_menu">Ir al Menú Principal</string>
+</resources>

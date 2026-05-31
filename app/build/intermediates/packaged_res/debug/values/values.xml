@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F5F7FA</color>
+    <color name="error">#B00020</color>
+    <color name="holiday_bg">#E3F2FD</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_variant">#003c8f</color>
+    <color name="secondary">#0288D1</color>
+    <color name="status_cancelled">#B00020</color>
+    <color name="status_completed">#2E7D32</color>
+    <color name="status_scheduled">#1565C0</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="app_name">Clínica San Gabriel</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_appointments">Citas</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_notifications">Avisos</string>
+    <string name="nav_patients">Pacientes</string>
+    <string name="password">Contraseña</string>
+    <string name="username">Usuario</string>
+    <style name="Theme.ConsultorioMedico" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+    <style name="Theme.ConsultorioMedico.NoActionBar" parent="Theme.ConsultorioMedico">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

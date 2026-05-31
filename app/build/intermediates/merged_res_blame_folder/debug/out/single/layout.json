@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_agenda.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_agenda.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_patient_form.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_patient_form.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_patient_list.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_patient_list.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/activity_login.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_appointment_form.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_appointment_form.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_notifications.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/item_appointment.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/item_appointment.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_dashboard.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_consultation_detail.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_consultation_detail.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/item_patient.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/item_patient.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_appointment_list.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_appointment_list.xml"
+    },
+    {
+        "merged": "com.clinicasangabriel.app-mergeDebugResources-52:/layout/fragment_daily_report.xml",
+        "source": "com.clinicasangabriel.app-main-55:/layout/fragment_daily_report.xml"
+    }
+]
